@@ -20,9 +20,11 @@ Orig Proposal: https://docs.google.com/document/d/1OyGTkCF57SwuDTj3bdJzIN-5x-K8K
 * Socket.io
 
 ## Implementation timeline
-1. Monday - Wednesday: Gameplay
-2. Thursday and Friday: Styling, music, and sound effects
-3. Extra time: Menu screen
+1. Monday: Render game-board and cursor
+2. Tuesday: Get cursor to move and switch blocks
+3. Wednesday: Get blocks to disappear when correctly matched up
+4. Thursday and Friday: Styling, music, and sound effects
+* Extra time: Menu screen
 
 ## Wireframes 
 https://drive.google.com/file/d/1Ck1z6Wmao0LZF9EOToFO5s0hsZNU2XCR/view?usp=sharing
